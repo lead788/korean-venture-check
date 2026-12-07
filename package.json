@@ -1,0 +1,51 @@
+{
+  "name": "korean-venture-check",
+  "version": "1.0.0",
+  "description": "사업자번호로 벤처기업 인증 여부를 확인하는 Node.js 라이브러리 | Check whether a Korean company holds venture company certification.",
+  "keywords": [
+    "korean",
+    "korea",
+    "venture",
+    "venture-company",
+    "company-certification",
+    "벤처기업확인",
+    "벤처인증",
+    "벤처기업조회",
+    "벤처확인서",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/venture_biz_info?utm_source=npm&utm_medium=lib&utm_campaign=korean-venture-check",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-venture-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-venture-check/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
