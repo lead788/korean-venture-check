@@ -1,6 +1,6 @@
 {
   "name": "korean-venture-check",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "사업자번호로 벤처기업 인증 여부를 확인하는 Node.js 라이브러리 | Check whether a Korean company holds venture company certification.",
   "keywords": [
     "korean",
